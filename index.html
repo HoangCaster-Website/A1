@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A1 Nails & Spa, Clonmel. Manicure, pedicure, BIAB, acrylic and custom nail art.">
+  <meta name="theme-color" content="#151311">
+  <link rel="preload" as="image" href="https://ik.imagekit.io/noc/A1-new/a1-hero-nails.png">
+  <title>A1 Nails & Spa | Clonmel</title>
+  <style>
+    :root {
+      --ink: #171411;
+      --black: #121110;
+      --paper: #f5f0e9;
+      --champagne: #e7d5c8;
+      --gold: #b68b52;
+      --gold-dark: #8b6033;
+      --muted: #6d6259;
+      --line: #d9cbbd;
+      --serif: "Bodoni MT", "Didot", Georgia, serif;
+      --sans: Arial, "Helvetica Neue", sans-serif
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      overflow-x: clip;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.5
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%
+    }
+
+    .wrap {
+      width: min(1180px, calc(100% - 48px));
+      margin: auto
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0
+    }
+
+    h1,
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--gold-dark);
+      font-size: .67rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 19px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+      transition: .2s
+    }
+
+    .button:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--ink);
+      transform: translateY(-2px)
+    }
+
+    .button.outline {
+      background: transparent;
+      color: var(--ink)
+    }
+
+    .button.outline:hover {
+      background: var(--ink);
+      color: var(--paper)
+    }
+
+    .utility {
+      background: var(--black);
+      color: #e9ddd0;
+      font-size: .69rem
+    }
+
+    .utility .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 38px;
+      gap: 20px
+    }
+
+    .utility-items,
+    .utility-social {
+      display: flex;
+      align-items: center;
+      gap: 24px
+    }
+
+    .utility a:hover {
+      color: #dcb276
+    }
+
+    .utility-social {
+      gap: 13px;
+      color: #dcb276;
+      font-size: .95rem;
+      font-family: Georgia, serif
+    }
+
+    header {
+      position: relative;
+      z-index: 2;
+      background: var(--black);
+      color: var(--paper);
+      border-top: 1px solid rgba(231, 213, 200, .13)
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 79px
+    }
+
+    .brand {
+      font-family: var(--serif);
+      font-size: 2rem;
+      line-height: .85;
+      letter-spacing: -.06em
+    }
+
+    .brand small {
+      display: block;
+      margin-top: 8px;
+      color: #d4ad78;
+      font-family: var(--sans);
+      font-size: .47rem;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      color: #ded2c5;
+      font-size: .67rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase
+    }
+
+    .nav-links a:hover {
+      color: #d4ad78
+    }
+
+    nav .button {
+      border-color: #b68b52;
+      background: transparent;
+      color: #e9d9c4
+    }
+
+    nav .button:hover {
+      background: #b68b52;
+      color: var(--ink)
+    }
+
+    .hero {
+      position: relative;
+      display: block;
+      min-height: 560px;
+      overflow: hidden;
+      padding: 0;
+      background: #2a211d
+    }
+
+    .hero-copy {
+      position: absolute;
+      z-index: 2;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: min(1180px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 70px 0;
+      color: #fff8ef;
+      pointer-events: none
+    }
+
+    .hero-copy > * {
+      pointer-events: auto
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(20, 14, 12, .72) 0%, rgba(20, 14, 12, .34) 45%, rgba(20, 14, 12, .1) 100%)
+    }
+
+    .hero-copy h1 {
+      margin-bottom: 17px;
+      font-size: clamp(3.8rem, 6.8vw, 6.7rem);
+      line-height: .85;
+      letter-spacing: -.06em
+    }
+
+    .hero-copy>p:not(.eyebrow) {
+      max-width: 370px;
+      margin-bottom: 26px;
+      color: #f3e7da
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .hero-media {
+      height: 560px;
+      background: #d7c5b9
+    }
+
+    .hero-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center
+    }
+
+    .social-strip {
+      background: #171310;
+      border-top: 1px solid rgba(216, 176, 113, .35);
+      border-bottom: 1px solid rgba(216, 176, 113, .35);
+      padding: 0;
+      color: #f4e9dc
+    }
+
+    .social-strip .wrap {
+      display: grid;
+      grid-template-columns: .85fr 1fr 1fr 1fr
+    }
+
+    .social-lead {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 122px;
+      padding-right: 24px
+    }
+
+    .social-lead strong {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+      line-height: .95
+    }
+
+    .social-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-height: 98px;
+      padding: 18px 25px;
+      border-left: 1px solid rgba(216, 176, 113, .28);
+      transition: .2s
+    }
+
+    .social-card:first-child {
+      border-left: 0
+    }
+
+    .social-card:hover {
+      background: #2a211d
+    }
+
+    .social-icon {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      place-items: center;
+      border: 1px solid #d8b071;
+      border-radius: 50%;
+      color: #d8b071;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      line-height: 1
+    }
+
+    .social-card b,
+    .social-card span {
+      display: block
+    }
+
+    .social-card b {
+      font-size: .88rem
+    }
+
+    .social-card b.social-icon {
+      display: grid;
+      font-size: 1.55rem
+    }
+
+    .social-card span {
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: .78rem
+    }
+
+    section {
+      padding: 105px 0
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto 42px
+    }
+
+    .section-head h2 {
+      margin-bottom: 12px;
+      font-size: clamp(2.8rem, 5vw, 4.7rem);
+      line-height: .9
+    }
+
+    .section-head p:not(.eyebrow) {
+      margin-bottom: 0;
+      color: var(--muted)
+    }
+
+    .services {
+      background: #fcfaf7
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 18px
+    }
+
+    .service {
+      text-align: center
+    }
+
+    .service-mark {
+      display: grid;
+      width: 72px;
+      height: 72px;
+      place-items: center;
+      margin: 0 auto 13px;
+      border: 1px solid #cdb697;
+      border-radius: 50%;
+      color: var(--gold-dark);
+      font-family: var(--serif);
+      font-size: 1.75rem
+    }
+
+    .service h3 {
+      margin-bottom: 5px;
+      font-size: .75rem;
+      letter-spacing: .1em;
+      text-transform: uppercase
+    }
+
+    .service p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .8rem
+    }
+
+    .gallery {
+      padding-top: 0;
+      background: #fcfaf7
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 9px
+    }
+
+    .gallery-grid figure {
+      min-height: 205px;
+      margin: 0;
+      overflow: hidden;
+      background: #ddd
+    }
+
+    .gallery-grid img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .4s
+    }
+
+    .gallery-grid figure:hover img {
+      transform: scale(1.045)
+    }
+
+    .gallery-cta {
+      display: block;
+      width: max-content;
+      margin: 26px auto 0
+    }
+
+    .booking-band {
+      position: relative;
+      overflow: hidden;
+      padding: 0;
+      background: #1a1410 url('https://ik.imagekit.io/noc/A1-new/a1-storefront.png') center/cover no-repeat;
+      color: #f5eadc
+    }
+
+    .booking-band:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(13, 10, 8, .68)
+    }
+
+    .booking-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 8vw;
+      align-items: center;
+      padding: 66px 0
+    }
+
+    .booking-inner h2 {
+      margin-bottom: 12px;
+      font-size: clamp(2.7rem, 4.6vw, 4.6rem);
+      line-height: .9
+    }
+
+    .booking-inner p {
+      max-width: 380px;
+      margin-bottom: 0;
+      color: #e9d8c7
+    }
+
+    .booking-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end
+    }
+
+    .booking-actions .button {
+      border-color: #d8b071;
+      background: #d8b071;
+      color: var(--ink)
+    }
+
+    .booking-actions .button.outline {
+      border-color: #eadbc9;
+      background: transparent;
+      color: #eadbc9
+    }
+
+    .booking-actions .button.outline:hover {
+      background: #eadbc9;
+      color: var(--ink)
+    }
+
+    .prices {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 8vw
+    }
+
+    .prices-copy {
+      position: sticky;
+      top: 20px;
+      align-self: start
+    }
+
+    .prices-copy h2 {
+      margin-bottom: 15px;
+      font-size: clamp(2.8rem, 4.5vw, 4.4rem);
+      line-height: .9
+    }
+
+    .prices-copy p:not(.eyebrow) {
+      max-width: 340px;
+      color: var(--muted)
+    }
+
+    .price-list {
+      border-top: 1px solid var(--line)
+    }
+
+    details {
+      border-bottom: 1px solid var(--line)
+    }
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+      cursor: pointer;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      list-style: none
+    }
+
+    summary::-webkit-details-marker {
+      display: none
+    }
+
+    summary:after {
+      content: "+";
+      color: var(--gold-dark);
+      font-family: var(--sans);
+      font-size: 1rem
+    }
+
+    details[open] summary:after {
+      content: "−"
+    }
+
+    .price-body {
+      padding: 0 0 18px
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 5px 0;
+      color: var(--muted);
+      font-size: .9rem
+    }
+
+    .price-row strong {
+      color: var(--ink);
+      white-space: nowrap
+    }
+
+    .visit {
+      background: #eee5dc
+    }
+
+    .visit-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8vw;
+      align-items: end
+    }
+
+    .visit h2 {
+      font-size: clamp(2.8rem, 4.5vw, 4.4rem);
+      line-height: .9
+    }
+
+    .visit-links {
+      border-top: 1px solid #cfbcab
+    }
+
+    .visit-links a {
+      display: block;
+      padding: 16px 0;
+      border-bottom: 1px solid #cfbcab;
+      color: #4d4239
+    }
+
+    .visit-links a:hover {
+      color: var(--gold-dark)
+    }
+
+    .visit-links span {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--gold-dark);
+      font-size: .65rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase
+    }
+
+    footer {
+      padding: 36px 0 87px;
+      background: #121110;
+      color: #d9ccbc
+    }
+
+    .footer-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(231, 213, 200, .22);
+      font-size: .76rem
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      color: #d8b071;
+      font-weight: 700
+    }
+
+    .mobile-book {
+      display: none
+    }
+
+    @media(max-width:760px) {
+      .wrap {
+        width: min(100% - 32px, 560px)
+      }
+
+      .utility .wrap {
+        min-height: 34px
+      }
+
+      .utility-items {
+        gap: 13px;
+        font-size: .61rem
+      }
+
+      .utility-items span:first-child {
+        display: none
+      }
+
+      .utility-social {
+        gap: 10px
+      }
+
+      nav {
+        min-height: 67px;
+        gap: 12px
+      }
+
+      .brand {
+        font-size: 1.48rem
+      }
+
+      .brand small {
+        font-size: .37rem
+      }
+
+      .nav-links {
+        display: none
+      }
+
+      nav .button {
+        min-height: 40px;
+        padding: 8px 10px;
+        font-size: .58rem
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: 560px
+      }
+
+      .hero-copy {
+        width: calc(100% - 32px);
+        min-height: 560px;
+        padding: 68px 0 45px
+      }
+
+      .hero-copy h1 {
+        font-size: clamp(3.4rem, 16vw, 4.8rem)
+      }
+
+      .hero-media {
+        height: 560px
+      }
+
+      .hero-media img {
+        object-position: center 35%
+      }
+
+      .hero-actions {
+        display: grid;
+        grid-template-columns: 1fr
+      }
+
+      .hero-actions .button {
+        width: 100%
+      }
+
+      .social-strip .wrap {
+        grid-template-columns: 1fr
+      }
+
+      .social-lead {
+        min-height: 92px;
+        padding: 24px 0 14px
+      }
+
+      .social-card {
+        min-height: 74px;
+        padding: 15px 0;
+        border-left: 0;
+        border-top: 1px solid var(--line)
+      }
+
+      .social-card:first-of-type {
+        border-top: 0
+      }
+
+      section {
+        padding: 74px 0
+      }
+
+      .section-head {
+        margin-bottom: 32px
+      }
+
+      .service-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px
+      }
+
+      .service-mark {
+        width: 62px;
+        height: 62px
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 7px
+      }
+
+      .gallery-grid figure {
+        min-height: 170px
+      }
+
+      .gallery-grid figure:first-child {
+        grid-column: span 2;
+        min-height: 280px
+      }
+
+      .booking-inner,
+      .prices,
+      .visit-wrap {
+        grid-template-columns: 1fr;
+        gap: 30px
+      }
+
+      .booking-inner {
+        padding: 58px 0
+      }
+
+      .booking-actions {
+        justify-content: flex-start
+      }
+
+      .prices-copy {
+        position: static
+      }
+
+      .price-row span {
+        max-width: calc(100% - 55px)
+      }
+
+      .footer-line {
+        display: block
+      }
+
+      .footer-links {
+        margin-top: 13px
+      }
+
+      .mobile-book {
+        position: fixed;
+        z-index: 4;
+        right: 16px;
+        bottom: 16px;
+        display: inline-flex;
+        min-height: 50px;
+        box-shadow: 0 10px 22px rgba(0, 0, 0, .25)
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *:before,
+      *:after {
+        transition: none !important
+      }
+    }
+
+    .reviews {
+      padding: 0;
+      background: #fcfaf7
+    }
+
+    .review-panel {
+      display: grid;
+      grid-template-columns: 1fr .86fr;
+      gap: 8vw;
+      align-items: center;
+      padding: 75px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .review-panel h2 {
+      margin-bottom: 13px;
+      font-size: clamp(3rem, 5.2vw, 4.8rem);
+      line-height: .9
+    }
+
+    .review-panel p:not(.eyebrow) {
+      max-width: 450px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 1.04rem
+    }
+
+    .review-actions {
+      display: grid;
+      gap: 10px
+    }
+
+    .review-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 19px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: .92rem;
+      font-weight: 700
+    }
+
+    .review-link:first-child {
+      border-top: 1px solid var(--line)
+    }
+
+    .review-link span {
+      color: var(--gold-dark);
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      line-height: 1
+    }
+
+    .review-link:hover {
+      color: var(--gold-dark)
+    }
+
+    @media(max-width:760px) {
+      .review-panel {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 58px 0
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="utility">
+    <div class="wrap">
+      <div class="utility-items"><span>25 Mitchell St, Clonmel</span><span>+353 83 150 0119</span><span>Bookings
+          online</span></div>
+      <div class="utility-social"><a href="https://www.facebook.com/p/A1-Nails-Spa-61575378576092/" target="_blank"
+          rel="noopener" aria-label="Facebook">f</a><a href="https://www.instagram.com/a1nails.spa/" target="_blank"
+          rel="noopener" aria-label="Instagram">◎</a></div>
+    </div>
+  </div>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Primary navigation"><a class="brand" href="#top">A1 Nails & Spa<small>Beauty at your
+            fingertips</small></a>
+        <div class="nav-links"><a href="#services">Services</a><a href="#gallery">Gallery</a><a
+            href="#prices">Prices</a><a href="#visit">Contact</a></div><a class="button"
+          href="https://a1nailsspa.setmore.com/" target="_blank" rel="noopener">Book appointment</a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Welcome to</p>
+        <h1 id="hero-title">A1 Nails & Spa</h1>
+        <p>Manicures, BIAB, acrylics and bold nail art in the heart of Clonmel.</p>
+        <div class="hero-actions"><a class="button" href="https://a1nailsspa.setmore.com/" target="_blank"
+            rel="noopener">Book appointment</a><a class="button outline" href="https://www.instagram.com/a1nails.spa/"
+            target="_blank" rel="noopener">Follow Instagram</a></div>
+      </div>
+      <div class="hero-media"><img src="https://ik.imagekit.io/noc/A1-new/a1-hero-nails.png"
+          alt="Signature nail set by A1 Nails & Spa"></div>
+    </section>
+    <section class="social-strip" aria-label="Social media">
+      <div class="wrap"><div class="social-lead"><p class="eyebrow">A1 online</p><strong>See the latest sets.</strong></div><a class="social-card" href="https://a1nailsspa.setmore.com/" target="_blank"
+          rel="noopener"><b class="social-icon">✦</b>
+          <div><b>Book online</b><span>Pick your time with Setmore</span></div>
+        </a><a class="social-card" href="https://www.facebook.com/p/A1-Nails-Spa-61575378576092/" target="_blank"
+          rel="noopener"><b class="social-icon">f</b>
+          <div><b>Follow us on Facebook</b><span>Updates, photos and messages</span></div>
+        </a><a class="social-card" href="https://www.instagram.com/a1nails.spa/" target="_blank" rel="noopener"><b
+            class="social-icon">◎</b>
+          <div><b>Follow @a1nails.spa</b><span>Fresh sets and nail art ideas</span></div>
+        </a></div>
+    </section>
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Our services</p>
+          <h2>Luxury nail care</h2>
+          <p>Clean essentials, long-lasting sets and the details that make them yours.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service">
+            <div class="service-mark">M</div>
+            <h3>Manicure</h3>
+            <p>Polish, Shellac and care for hands.</p>
+          </article>
+          <article class="service">
+            <div class="service-mark">P</div>
+            <h3>Pedicure</h3>
+            <p>Simple, spa and deluxe options.</p>
+          </article>
+          <article class="service">
+            <div class="service-mark">B</div>
+            <h3>BIAB</h3>
+            <p>Refills, overlays and extensions.</p>
+          </article>
+          <article class="service">
+            <div class="service-mark">A</div>
+            <h3>Acrylic</h3>
+            <p>Fullsets and signature shapes.</p>
+          </article>
+          <article class="service">
+            <div class="service-mark">✦</div>
+            <h3>Nail Art</h3>
+            <p>French, chrome, ombré and more.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Our gallery</p>
+          <h2>Beautiful nails, made for you.</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-red-black-nail-art.png"
+              alt="Red and black acrylic nail design by A1 Nails"></figure>
+          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-orange-floral-nail-art.png" alt="Orange and floral nail art by A1 Nails"
+              loading="lazy"></figure>
+          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-classic-french.png" alt="Classic French manicure" loading="lazy"></figure>
+          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-chrome-detail.png" alt="Green chrome nail detail" loading="lazy"></figure>
+          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-manicure-detail.png" alt="Fine green French tip manicure" loading="lazy">
+          </figure>
+        </div><a class="button outline gallery-cta" href="https://www.instagram.com/a1nails.spa/" target="_blank"
+          rel="noopener">View more on Instagram</a>
+      </div>
+    </section>
+    <section class="reviews" id="reviews">
+      <div class="wrap review-panel">
+        <div>
+          <p class="eyebrow">Client reviews</p>
+          <h2>Your words mean everything.</h2>
+          <p>Had a great appointment at A1 Nails & Spa? Share your experience, or see what our clients are saying on
+            Facebook and Google Maps.</p>
+        </div>
+        <div class="review-actions"><a class="review-link"
+            href="https://www.facebook.com/p/A1-Nails-Spa-61575378576092/" target="_blank"
+            rel="noopener"><span>f</span>Read and leave a Facebook review <b>↗</b></a><a class="review-link"
+            href="https://maps.app.goo.gl/psWHuSYmT24p7ehd7" target="_blank" rel="noopener"><span>G</span>Read and leave
+            a Google review <b>↗</b></a></div>
+      </div>
+    </section>
+    <section class="booking-band">
+      <div class="wrap booking-inner">
+        <div>
+          <p class="eyebrow" style="color:#d8b071">Book your appointment</p>
+          <h2>Bring your idea. Leave with your set.</h2>
+          <p>Use our online booking, or message us through Facebook or Instagram for custom nail art.</p>
+        </div>
+        <div class="booking-actions"><a class="button" href="https://a1nailsspa.setmore.com/" target="_blank"
+            rel="noopener">Book now</a><a class="button outline" href="https://www.instagram.com/a1nails.spa/"
+            target="_blank" rel="noopener">Message us</a></div>
+      </div>
+    </section>
+    <section id="prices">
+      <div class="wrap prices">
+        <div class="prices-copy">
+          <p class="eyebrow">Price list</p>
+          <h2>Simple, clear pricing.</h2>
+          <p>All prices are in euro. Nail art is price on request, so message us with your inspiration first.</p><a
+            class="button outline" href="https://a1nailsspa.setmore.com/" target="_blank" rel="noopener">Book
+            online</a>
+        </div>
+        <div class="price-list">
+          <details open>
+            <summary>Manicure</summary>
+            <div class="price-body">
+              <div class="price-row"><span>File & normal polish</span><strong>€20</strong></div>
+              <div class="price-row"><span>Full manicure & polish</span><strong>€30</strong></div>
+              <div class="price-row"><span>Full manicure</span><strong>€15</strong></div>
+              <div class="price-row"><span>File & Shellac on hand</span><strong>€30</strong></div>
+              <div class="price-row"><span>Full manicure & Shellac</span><strong>€40</strong></div>
+              <div class="price-row"><span>Shellac on hand & toe</span><strong>€55</strong></div>
+            </div>
+          </details>
+          <details>
+            <summary>Pedicure</summary>
+            <div class="price-body">
+              <div class="price-row"><span>File & normal polish</span><strong>€20</strong></div>
+              <div class="price-row"><span>Mini spa pedicure</span><strong>€35</strong></div>
+              <div class="price-row"><span>Full spa pedicure</span><strong>€45</strong></div>
+              <div class="price-row"><span>Deluxe full spa pedicure</span><strong>€55</strong></div>
+              <div class="price-row"><span>File & Shellac on toe</span><strong>€30</strong></div>
+              <div class="price-row"><span>Mini spa pedicure & Shellac</span><strong>€40</strong></div>
+              <div class="price-row"><span>Full spa pedicure & Shellac</span><strong>€50</strong></div>
+              <div class="price-row"><span>Deluxe spa pedi & Shellac</span><strong>€60</strong></div>
+            </div>
+          </details>
+          <details>
+            <summary>Acrylic powder & BIAB</summary>
+            <div class="price-body">
+              <div class="price-row"><span>Acrylic refill & Shellac</span><strong>€45</strong></div>
+              <div class="price-row"><span>Acrylic overlay & Shellac</span><strong>€50</strong></div>
+              <div class="price-row"><span>Acrylic fullset & Shellac</span><strong>€55</strong></div>
+              <div class="price-row"><span>BIAB refill & Shellac</span><strong>€45</strong></div>
+              <div class="price-row"><span>BIAB overlay & Shellac</span><strong>€45</strong></div>
+              <div class="price-row"><span>BIAB extension & Shellac</span><strong>€50</strong></div>
+              <div class="price-row"><span>Add-on removal</span><strong>€5</strong></div>
+              <div class="price-row"><span>Add-on long nails</span><strong>€5</strong></div>
+            </div>
+          </details>
+          <details>
+            <summary>Extras & Little Beauties</summary>
+            <div class="price-body">
+              <div class="price-row"><span>Kids paint nails & toes</span><strong>€15</strong></div>
+              <div class="price-row"><span>Kids paint nails or toes</span><strong>€10</strong></div>
+              <div class="price-row"><span>French, ombré, cat eyes or chrome</span><strong>€5</strong></div>
+              <div class="price-row"><span>Shellac removal</span><strong>€10</strong></div>
+              <div class="price-row"><span>Acrylic/BIAB removal</span><strong>€15</strong></div>
+              <div class="price-row"><span>Diamond set of 10</span><strong>€5</strong></div>
+              <div class="price-row"><span>Nail art, price on request</span><strong>€5</strong></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="visit" id="visit">
+      <div class="wrap visit-wrap">
+        <div>
+          <p class="eyebrow">Find A1</p>
+          <h2>Come in,<br>take a break.</h2>
+        </div>
+        <div class="visit-links"><a href="https://maps.app.goo.gl/psWHuSYmT24p7ehd7" target="_blank"
+            rel="noopener"><span>Address</span>25 Mitchell St, Burgagery-Lands West, Clonmel, Co. Tipperary, E91 X259,
+            Ireland</a><a href="tel:+353831500119"><span>Phone</span>+353 83 150 0119</a><a
+            href="https://www.facebook.com/p/A1-Nails-Spa-61575378576092/" target="_blank"
+            rel="noopener"><span>Facebook</span>A1 Nails & Spa</a><a href="https://www.instagram.com/a1nails.spa/"
+            target="_blank" rel="noopener"><span>Instagram</span>@a1nails.spa</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-line"><span>© <span id="year"></span> A1 Nails & Spa</span>
+      <div class="footer-links"><a href="https://www.facebook.com/p/A1-Nails-Spa-61575378576092/" target="_blank"
+          rel="noopener">Facebook</a><a href="https://www.instagram.com/a1nails.spa/" target="_blank"
+          rel="noopener">Instagram</a><a href="https://a1nailsspa.setmore.com/" target="_blank"
+          rel="noopener">Book online</a></div>
+    </div>
+  </footer><a class="button mobile-book" href="https://a1nailsspa.setmore.com/" target="_blank"
+    rel="noopener">Book now</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+
+</html>
