@@ -426,8 +426,9 @@
     }
 
     .gallery-grid figure {
-      min-height: 205px;
+      min-width: 0;
       margin: 0;
+      aspect-ratio: 4 / 5;
       overflow: hidden;
       background: #ddd
     }
@@ -440,6 +441,32 @@
 
     .gallery-grid figure:hover img {
       transform: scale(1.045)
+    }
+
+    .gallery-more {
+      margin-top: 20px;
+      border: 0
+    }
+
+    .gallery-toggle {
+      display: flex;
+      width: max-content;
+      gap: 12px;
+      margin: auto;
+      font-family: var(--sans)
+    }
+
+    .gallery-toggle::after {
+      color: currentColor
+    }
+
+    .gallery-toggle:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 4px
+    }
+
+    .gallery-more .gallery-grid {
+      margin-top: 20px
     }
 
     .gallery-cta {
@@ -771,13 +798,9 @@
         gap: 7px
       }
 
-      .gallery-grid figure {
-        min-height: 170px
-      }
-
-      .gallery-grid figure:first-child {
+      .gallery-featured figure:first-child {
         grid-column: span 2;
-        min-height: 280px
+        aspect-ratio: 4 / 3
       }
 
       .booking-inner,
@@ -990,16 +1013,94 @@
           <p class="eyebrow">Our gallery</p>
           <h2>Beautiful nails, made for you.</h2>
         </div>
-        <div class="gallery-grid">
-          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-red-black-nail-art.png"
-              alt="Red and black acrylic nail design by A1 Nails"></figure>
-          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-orange-floral-nail-art.png" alt="Orange and floral nail art by A1 Nails"
-              loading="lazy"></figure>
-          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-classic-french.png" alt="Classic French manicure" loading="lazy"></figure>
-          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-chrome-detail.png" alt="Green chrome nail detail" loading="lazy"></figure>
-          <figure><img src="https://ik.imagekit.io/noc/A1-new/a1-manicure-detail.png" alt="Fine green French tip manicure" loading="lazy">
-          </figure>
-        </div><a class="button outline gallery-cta" href="https://www.instagram.com/a1nails.spa/" target="_blank"
+        <div class="gallery-grid gallery-featured">
+          <figure><img src="images_1796655947751/image_1796655946141.jpg"
+              alt="Red, black and white graphic nail art" loading="lazy" decoding="async"></figure>
+          <figure><img src="images_1796655947751/image_1796655946865.jpg"
+              alt="Bright blue nails with raised decorative details" loading="lazy" decoding="async"></figure>
+          <figure><img src="images_1796655947751/image_1796655946900.jpg"
+              alt="Square nude nails with classic white French tips" loading="lazy" decoding="async"></figure>
+          <figure><img src="images_1796655947751/image_1796655946633.jpg"
+              alt="Pink and yellow nails with floral art" loading="lazy" decoding="async"></figure>
+          <figure><img src="images_1796655947751/image_1796655947625.jpg"
+              alt="Yellow French tips with tiny black details" loading="lazy" decoding="async"></figure>
+        </div>
+        <details class="gallery-more">
+          <summary class="button outline gallery-toggle">More nail designs</summary>
+          <div class="gallery-grid">
+            <figure><img src="images_1796655947751/image_1796655946133.jpg"
+                alt="Deep red nails in front of a Christmas tree" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946135.jpg"
+                alt="Festive red and gold nails" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946136.jpg"
+                alt="Purple and black checkerboard nail art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946137.jpg"
+                alt="Pink nails with burgundy tips and tiny accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946138.jpg"
+                alt="Glossy burgundy stiletto nails" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946143.jpg"
+                alt="Black tips with bronze and ivory accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946144.jpg"
+                alt="Sheer pink almond nails at the manicure table" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946145.jpg"
+                alt="Soft pink manicure with pale tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946292.jpg"
+                alt="Glossy pink nails with glitter accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946444.jpg"
+                alt="Blue cat-eye nails with a striped accent" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946479.jpg"
+                alt="Icy blue and white nail art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946512.jpg"
+                alt="Pearly white and silver glitter nails" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946565.jpg"
+                alt="Pink and lilac nails with small white flowers" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946598.jpg"
+                alt="Green French tips with accent flowers" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946667.jpg"
+                alt="Glittery pink French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946701.jpg"
+                alt="Pastel pink and blue French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946737.jpg"
+                alt="Long pink French tips with glitter accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946791.jpg"
+                alt="Red and gold holiday nail art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946830.jpg"
+                alt="Shimmering blue-green nail accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946939.jpg"
+                alt="Nude almond nails with glossy black tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655946974.jpg"
+                alt="Long square nails with pale pink French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947008.jpg"
+                alt="Soft pink and white almond nail art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947127.jpg"
+                alt="Black French tips with white line art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947177.jpg"
+                alt="Sheer pink nails with dark accent details" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947213.jpg"
+                alt="White line art on pink almond nails" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947247.jpg"
+                alt="Orange and pink nails with white flowers" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947280.jpg"
+                alt="Red V-shaped French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947314.jpg"
+                alt="Pink nails with red bows and French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947348.jpg"
+                alt="Long, pearly pink nails" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947383.jpg"
+                alt="Deep red and silver holiday nail art" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947519.jpg"
+                alt="Iridescent purple French tips" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947551.jpg"
+                alt="Pastel multicoloured nails with glitter details" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947587.jpg"
+                alt="Emerald green chrome nails with decorative accents" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947661.jpg"
+                alt="Pink and burgundy nails with floral details" loading="lazy" decoding="async"></figure>
+            <figure><img src="images_1796655947751/image_1796655947713.jpg"
+                alt="Glossy red almond nails outdoors" loading="lazy" decoding="async"></figure>
+          </div>
+        </details>
+        <a class="button outline gallery-cta" href="https://www.instagram.com/a1nails.spa/" target="_blank"
           rel="noopener">View more on Instagram</a>
       </div>
     </section>
